@@ -1,0 +1,69 @@
+/* Extra visual polish for neon/glass effects */
+html, body {
+  height: 100%;
+  background: radial-gradient(ellipse at top left, rgba(8,14,30,0.6), rgba(2,4,10,1));
+}
+
+h1, h2, h3 {
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  background: linear-gradient(90deg,#bfe9ff,#ffd2ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 6px 30px rgba(95,177,255,0.06);
+}
+
+.glass {
+  position: relative;
+  border: 1px solid rgba(95,177,255,0.06);
+  box-shadow: 0 10px 30px rgba(3,8,20,0.6), 0 0 30px rgba(95,177,255,0.03) inset;
+}
+
+.glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow: 0 0 40px rgba(95,177,255,0.06);
+}
+
+.neon-card {
+  border: 1px solid rgba(95,177,255,0.10);
+  box-shadow: 0 8px 40px rgba(95,177,255,0.03);
+}
+
+.neon-card::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(120deg, rgba(95,177,255,0.06), rgba(201,119,255,0.04));
+  filter: blur(10px);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.btn-primary {
+  transition: transform .18s ease, box-shadow .18s ease;
+  box-shadow: 0 6px 30px rgba(95,177,255,0.12);
+}
+
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(95,177,255,0.16); }
+
+.btn-secondary { transition: box-shadow .12s ease; }
+.btn-secondary:hover { box-shadow: 0 8px 30px rgba(95,177,255,0.06); }
+
+.input:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(95,177,255,0.06);
+  border-color: rgba(95,177,255,0.18);
+}
+
+header .w-12 { box-shadow: 0 6px 30px rgba(124,203,255,0.06); }
+
+@media (max-width: 768px) {
+  nav.hidden.md\:flex { display: none; }
+}

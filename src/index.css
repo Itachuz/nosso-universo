@@ -1,0 +1,44 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--glass-bg: rgba(13, 18, 33, 0.62);
+}
+
+.glass {
+	background: linear-gradient(180deg, rgba(23,25,47,0.12), rgba(6,7,15,0.7));
+	backdrop-filter: blur(12px);
+	border-radius: 1rem;
+	border: 1px solid rgba(255,255,255,0.06);
+}
+
+.neon-card { position: relative; overflow: hidden; }
+.neon-card::before { content: ''; position: absolute; inset:0; background: radial-gradient(circle at top left, rgba(124,203,255,0.08), transparent 18%), radial-gradient(circle at bottom right, rgba(201,119,255,0.06), transparent 16%); pointer-events:none }
+
+.btn-primary {
+	background: linear-gradient(135deg,#5fb1ff,#c967ff);
+	color: white;
+	padding: 0.5rem 1rem;
+	border-radius: 9999px;
+	font-weight: 600;
+}
+
+.btn-secondary {
+	background: rgba(255,255,255,0.06);
+	border: 1px solid rgba(255,255,255,0.14);
+	color: #d9e1ff;
+	padding: 0.5rem 1rem;
+	border-radius: 9999px;
+	font-weight: 600;
+}
+
+.input {
+	width: 100%;
+	padding: 0.75rem;
+	border-radius: 0.5rem;
+	background: #0f1325;
+	border: 1px solid rgba(255,255,255,0.1);
+	color: #eef3ff;
+}
